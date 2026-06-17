@@ -1,0 +1,24 @@
+FEATURE DESCRIPTIONS
+==================================================
+
+HOURLY & DAILY FEATURES:
+  power_mean     - Average power in Watts
+  power_max      - Maximum power in Watts
+  power_min      - Minimum power in Watts
+  power_std      - Standard deviation of power
+  on_seconds     - Seconds appliance was ON (hourly)
+  on_minutes     - Minutes appliance was ON (daily)
+  energy_kwh     - Energy consumed in kWh
+  usage_events   - Number of ON/OFF cycles (daily)
+  appliance      - Appliance name
+  hour           - Hour of day (0-23)
+  day            - Day of month (1-31)
+  month          - Month (1-12)
+  year           - Year
+  day_of_week    - Day of week (0=Mon, 6=Sun)
+  day_name       - Day name (Monday, etc.)
+  month_name     - Month name (January, etc.)
+  is_weekend     - 1 if weekend, 0 if weekday
+  is_working_hour - 1 if 9-5, 0 otherwise
+  time_of_day    - Night/Morning/Afternoon/Evening
+  season         - Spring/Summer/Autumn/Winter

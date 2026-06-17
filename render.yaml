@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: energy-advisor
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn stage_pro_upload:app --host 0.0.0.0 --port $PORT
